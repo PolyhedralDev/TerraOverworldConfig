@@ -36,8 +36,8 @@ for (num b = 0; b < branches; b = b + 1) {
     dy = dy / mag;
     dz = dz / mag;
     for (num i = 0; i < branchLength; i = i + 0.5) {
-        block(x + dx * i, y + dy * i, z + dz * i, "minecraft:azalea_leaves[distance=1,persistent=false]", false);
-        block(x + dx * i, y + dy * i + 0.5, z + dz * i, "minecraft:azalea_leaves[distance=1,persistent=false]", false);
+        block(x + dx * i, y + dy * i, z + dz * i, "minecraft:azalea_leaves[distance=1,persistent=true]", false);
+        block(x + dx * i, y + dy * i + 0.5, z + dz * i, "minecraft:azalea_leaves[distance=1,persistent=true]", false);
         // Downwards velocity as branch is further away
         dy = dy - droop;
         // Normalize vector

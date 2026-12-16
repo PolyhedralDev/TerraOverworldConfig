@@ -6,7 +6,7 @@ num leafBottomHeight = 3 + randomInt(2);
 str trunkBlockX = "minecraft:stripped_pale_oak_log[axis=x]";
 str trunkBlockY = "minecraft:stripped_pale_oak_log[axis=y]";
 str trunkBlockZ = "minecraft:stripped_pale_oak_log[axis=z]";
-str leafBlock   = "minecraft:acacia_leaves[distance=1,persistent=false]";
+str leafBlock   = "minecraft:acacia_leaves[distance=1,persistent=true]";
 
 // Tree gen logic
 num leafMidPointRatio = 0.4;

@@ -1,6 +1,6 @@
-str blockID = "minecraft:azalea_leaves[distance=1,persistent=false]";
+str blockID = "minecraft:azalea_leaves[distance=1,persistent=true]";
 if (randomInt(4) == 0) {
-    blockID = "minecraft:flowering_azalea_leaves[distance=1,persistent=false]";
+    blockID = "minecraft:flowering_azalea_leaves[distance=1,persistent=true]";
 }
 block(0, 0, 0, blockID, false);
 if (randomInt(4) == 0) {

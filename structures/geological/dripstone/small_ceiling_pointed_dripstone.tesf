@@ -10,14 +10,14 @@ for (num i = 0; i <= length; i = i + 1) {
     if (blockID != "minecraft:air") {
         if (blockID == "minecraft:pointed_dripstone") {
             merge = true;
-            block(0, -i - 1, 0, "minecraft:pointed_dripstone[vertical_direction=up, thickness=tip_merge]");
+            block(0, -i - 1, 0, "minecraft:pointed_dripstone[vertical_direction=up,thickness=tip_merge]");
         }
         clampedLength = i - 1;
         break;
     }
 }
 for (num i = 1; i <= clampedLength; i = i + 1) {
-    str blockID = "minecraft:pointed_dripstone[vertical_direction=down, ";
+    str blockID = "minecraft:pointed_dripstone[vertical_direction=down,";
     if (i == 1) {
         if (merge) blockID = blockID + "thickness=tip_merge]";
         else blockID = blockID + "thickness=tip]";

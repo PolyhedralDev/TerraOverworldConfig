@@ -6,7 +6,7 @@ num leafBottomHeight = 1 + randomInt(8);
 str trunkBlockX = "minecraft:spruce_log[axis=x]";
 str trunkBlockY = "minecraft:spruce_log[axis=y]";
 str trunkBlockZ = "minecraft:spruce_log[axis=z]";
-str leafBlock   = "minecraft:spruce_leaves[distance=1,persistent=false]";
+str leafBlock   = "minecraft:spruce_leaves[distance=1,persistent=true]";
 
 num leafMidPointRatio = 0.1;
 num leafMidHeight = leafBottomHeight + (leafTopHeight - leafBottomHeight) * leafMidPointRatio;

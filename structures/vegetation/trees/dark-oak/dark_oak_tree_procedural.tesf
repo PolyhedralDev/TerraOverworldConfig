@@ -6,7 +6,7 @@ num leafBottomHeight = 1 + randomInt(2);
 str trunkBlockX = "minecraft:dark_oak_log[axis=x]";
 str trunkBlockY = "minecraft:dark_oak_log[axis=y]";
 str trunkBlockZ = "minecraft:dark_oak_log[axis=z]";
-str leafBlock   = "minecraft:dark_oak_leaves[distance=1,persistent=false]";
+str leafBlock   = "minecraft:dark_oak_leaves[distance=1,persistent=true]";
 
 // Tree gen logic
 num leafMidPointRatio = 0.3;

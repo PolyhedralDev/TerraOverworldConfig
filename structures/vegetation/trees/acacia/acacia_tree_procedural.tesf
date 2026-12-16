@@ -3,7 +3,7 @@ num randPrecision = 100;
 // Blocks to be used in the tree
 str trunkBlock = "minecraft:acacia_log";
 str topBranchBlock = "minecraft:acacia_log";
-str leafBlock = "minecraft:acacia_leaves[distance=1,persistent=false]";
+str leafBlock = "minecraft:acacia_leaves[distance=1,persistent=true]";
 
 num trunkHeight = randomInt(6) + 1; // Length of main trunk
 

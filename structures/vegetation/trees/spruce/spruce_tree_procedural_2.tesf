@@ -4,7 +4,7 @@ num pi = 3.14159;
 
 str trunkBlock = "minecraft:spruce_log";
 str branchBlock = "minecraft:spruce_wood";
-str leafBlock = "minecraft:azalea_leaves[persistent=false,distance=1]";
+str leafBlock = "minecraft:azalea_leaves[persistent=true,distance=1]";
 
 num trunkRadius = 1.4;
 num trunkHeight = 40 + randomInt(10);

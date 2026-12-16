@@ -2,7 +2,7 @@ num randPrecision = 100;
 num goldenAngle = 2.39996;
 num pi = 3.14159;
 
-str leafBlock = "minecraft:pale_oak_leaves[distance=1,persistent=false]";
+str leafBlock = "minecraft:pale_oak_leaves[distance=1,persistent=true]";
 
 num length = 5 + randomInt(3);
 
