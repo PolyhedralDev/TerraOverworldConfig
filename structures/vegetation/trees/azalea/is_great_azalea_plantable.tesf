@@ -1,6 +1,12 @@
 str blockID = getBlock(0, 0, 0);
 if (blockID != "minecraft:dirt" &&
     blockID != "minecraft:coarse_dirt" &&
-    blockID != "minecraft:grass_block") {
+    blockID != "minecraft:grass_block" &&
+    blockID != "minecraft:mud" &&
+    blockID != "minecraft:podzol" &&
+    blockID != "minecraft:moss_block" &&
+    blockID != "minecraft:pale_moss_block" &&
+    blockID != "minecraft:rooted_dirt" &&
+    blockID != "minecraft:mycelium") {
     fail;
 }

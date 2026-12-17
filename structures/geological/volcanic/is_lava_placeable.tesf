@@ -11,6 +11,18 @@ if (blockID != "minecraft:basalt" &&
     blockID != "minecraft:coarse_dirt" &&
     blockID != "minecraft:grass_block" &&
     blockID != "minecraft:lava" &&
-    blockID != "minecraft:magma_block") {
+    blockID != "minecraft:magma_block" &&
+    blockID != "minecraft:sand" &&
+    blockID != "minecraft:red_sand" &&
+    blockID != "minecraft:gravel" &&
+    blockID != "minecraft:podzol" &&
+    blockID != "minecraft:mud" &&
+    blockID != "minecraft:moss_block" &&
+    blockID != "minecraft:snow_block" &&
+    blockID != "minecraft:deepslate" &&
+    blockID != "minecraft:calcite" &&
+    blockID != "minecraft:obsidian" &&
+    blockID != "minecraft:terracotta" &&
+    blockID != "minecraft:packed_ice") {
     fail;
 }

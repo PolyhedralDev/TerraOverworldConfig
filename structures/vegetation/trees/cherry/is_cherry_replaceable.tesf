@@ -1,6 +1,8 @@
 str blockID = getBlock(0, 0, 0);
 if (blockID != "minecraft:air" &&
     blockID != "minecraft:cherry_leaves" &&
-    blockID != "minecraft:cherry_log") {
+    blockID != "minecraft:cherry_log" &&
+    blockID != "minecraft:snow" &&
+    blockID != "minecraft:cherry_wood") {
     fail;
 }

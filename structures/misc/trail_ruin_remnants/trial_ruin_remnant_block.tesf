@@ -1,4 +1,4 @@
-num random = randomInt(3);
+num random = randomInt(9);
 str setBlock = "minecraft:red_terracotta";
 
 if (random == 0) setBlock = "minecraft:red_terracotta";

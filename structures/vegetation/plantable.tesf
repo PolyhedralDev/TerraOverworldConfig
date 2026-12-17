@@ -6,6 +6,9 @@ if (blockBelow != "minecraft:grass_block" &&
     blockBelow != "minecraft:dirt" &&
     blockBelow != "minecraft:coarse_dirt" &&
     blockBelow != "minecraft:moss_block" &&
-    blockBelow != "minecraft:rooted_dirt") {
+    blockBelow != "minecraft:rooted_dirt" &&
+    blockBelow != "minecraft:mud" &&
+    blockBelow != "minecraft:pale_moss_block" &&
+    blockBelow != "minecraft:mycelium") {
     fail;
 }

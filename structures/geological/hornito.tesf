@@ -67,8 +67,8 @@ for (num y = -6; y < height; y = y + 1) {
 
 if (getBlock(1, height - 3, 0) != "minecraft:air" &&
     getBlock(0, height - 3, 1) != "minecraft:air" &&
-    getBlock(1, height - 3, 0) != "minecraft:air" &&
-    getBlock(0, height - 3, 1) != "minecraft:air") {
+    getBlock(-1, height - 3, 0) != "minecraft:air" &&
+    getBlock(0, height - 3, -1) != "minecraft:air") {
     str setBlock = "minecraft:air";
     if (getBlock(0, height, 0) == "minecraft:water") setBlock = "minecraft:water";
     block(0, height - 1, 0, setBlock, true);
@@ -118,7 +118,7 @@ for (num tubeLevel = 0; tubeLevel <= tubeDepth; tubeLevel = tubeLevel + 1) {
                         allSolid = false;
                     }
                     str setBlock = tubeOuterBlock;
-                    if (randomInt(2) == 0) setBlock = tubeOuterBlock;
+                    if (randomInt(2) == 0) setBlock = rockAltBlock;
                     block(x + xOffset, -tubeLevel, z + zOffset, setBlock);
                 }
             }

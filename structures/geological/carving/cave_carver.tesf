@@ -171,11 +171,11 @@ for (num t = 0; t < mainTunnelAmount; t = t + 1) {
                         break;
                     }
 
-                    if (getBlock(xTranslateSide + offsetX + radius, yTranslate, zTranslateSide + offsetZ + radius) == "minecraft:water" ||
-                        getBlock(xTranslateSide + offsetX + radius, yTranslate, zTranslateSide + offsetZ - radius) == "minecraft:water" ||
-                        getBlock(xTranslateSide + offsetX - radius, yTranslate, zTranslateSide + offsetZ + radius) == "minecraft:water" ||
-                        getBlock(xTranslateSide + offsetX - radius, yTranslate, zTranslateSide + offsetZ - radius) == "minecraft:water" ||
-                        getBlock(xTranslateSide + offsetX, yTranslate + radius, zTranslateSide + offsetZ) == "minecraft:water") {
+                    if (getBlock(xTranslateSide + offsetX + radius, yTranslateSide, zTranslateSide + offsetZ + radius) == "minecraft:water" ||
+                        getBlock(xTranslateSide + offsetX + radius, yTranslateSide, zTranslateSide + offsetZ - radius) == "minecraft:water" ||
+                        getBlock(xTranslateSide + offsetX - radius, yTranslateSide, zTranslateSide + offsetZ + radius) == "minecraft:water" ||
+                        getBlock(xTranslateSide + offsetX - radius, yTranslateSide, zTranslateSide + offsetZ - radius) == "minecraft:water" ||
+                        getBlock(xTranslateSide + offsetX, yTranslateSide + radius, zTranslateSide + offsetZ) == "minecraft:water") {
                         break;
                     }
 

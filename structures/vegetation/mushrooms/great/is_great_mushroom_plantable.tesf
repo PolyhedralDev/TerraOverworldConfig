@@ -7,6 +7,11 @@ if (blockID != "minecraft:dirt" &&
     blockID != "minecraft:ice" &&
     blockID != "minecraft:blue_ice" &&
     blockID != "minecraft:packed_ice" &&
-    blockID != "minecraft:mycelium") {
+    blockID != "minecraft:mycelium" &&
+    blockID != "minecraft:mud" &&
+    blockID != "minecraft:podzol" &&
+    blockID != "minecraft:moss_block" &&
+    blockID != "minecraft:pale_moss_block" &&
+    blockID != "minecraft:rooted_dirt") {
     fail;
 }
