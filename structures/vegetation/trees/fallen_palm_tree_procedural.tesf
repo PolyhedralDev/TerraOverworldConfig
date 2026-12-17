@@ -35,13 +35,6 @@ for (num l = buffer; l <= buffer + length; l = l + 1) {
         scanUp = scanUp + 1;
     }
     if (scanUp >= 12) continue;
-    // Climb out of terrain first so the log is not buried when the ground is above the scan start
-    num scanUp = 0;
-    while (scanUp < 12 && check(l * dx, yTranslate - 1, l * dz) == "LAND") {
-        yTranslate = yTranslate + 1;
-        scanUp = scanUp + 1;
-    }
-    if (scanUp >= 12) continue;
     while (check(l * dx, yTranslate - 1, l * dz) != "LAND") yTranslate = yTranslate - 1;
 
     if (getBlock(l * dx, yTranslate - 1, l * dz) == woodBlockY) continue;

@@ -97,16 +97,6 @@ for (num l = buffer; l <= length; l = l + 1) {
         scanUp = scanUp + 1;
     }
     if (scanUp >= 12) continue;
-    // Climb out of terrain first so the log is not buried when the ground is above the scan start
-    num scanUp = 0;
-    while (scanUp < 12 && (check(l * dx, yTranslate - 1, l * dz) == "LAND" ||
-        check(l * dx + 1, yTranslate - 1, l * dz) == "LAND" ||
-        check(l * dx + 1, yTranslate - 1, l * dz + 1) == "LAND" ||
-        check(l * dx, yTranslate - 1, l * dz + 1) == "LAND")) {
-        yTranslate = yTranslate + 1;
-        scanUp = scanUp + 1;
-    }
-    if (scanUp >= 12) continue;
     while (check(l * dx, yTranslate - 1, l * dz) != "LAND" &&
         check(l * dx + 1, yTranslate - 1, l * dz) != "LAND" &&
         check(l * dx + 1, yTranslate - 1, l * dz + 1) != "LAND" &&
