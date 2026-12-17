@@ -1,5 +1,7 @@
 num count = 6 + randomInt(10); // 4-12
 
+num placed = 0;
+
 for (num p = 0; p < count; p = p + 1) {
 
     num theta = randomInt(360) * 3.14159 / 180; // Pick random angle
@@ -10,9 +12,13 @@ for (num p = 0; p < count; p = p + 1) {
 
     // Check from top downwards for valid spawn
     num y = 4;
-    while (!structure(x, y, z, "plantable", "NONE")) {
+    while (y >= -4 && !structure(x, y, z, "plantable", "NONE")) {
         y = y - 1;
-        if (y < -4) fail;
     }
-    block(x, y, z, "minecraft:potatoes[age=4]");
+    if (y >= -4) {
+        block(x, y, z, "minecraft:potatoes[age=4]");
+        placed = placed + 1;
+    }
 }
+
+if (placed == 0) fail;

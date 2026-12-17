@@ -22,13 +22,13 @@ if (check(-1, 0, 0) == "LAND") {
 
 // Finally add vines of random lengths coming from center column
 num vineDepthNorth = randomInt(10);
-for (num i = leafDepth; i < leafDepth + vineDepthNorth; i = i + 1) block(0, -i, -1, "minecraft:vine[south=true]", false);
+for (num i = leafDepth - 1; i < leafDepth - 1 + vineDepthNorth; i = i + 1) block(0, -i, -1, "minecraft:vine[south=true]", false);
 num vineDepthSouth = randomInt(10);
-for (num i = leafDepth; i < leafDepth + vineDepthSouth; i = i + 1) block(0, -i, 1, "minecraft:vine[north=true]", false);
+for (num i = leafDepth - 1; i < leafDepth - 1 + vineDepthSouth; i = i + 1) block(0, -i, 1, "minecraft:vine[north=true]", false);
 num vineDepthEast = randomInt(10);
-for (num i = leafDepth; i < leafDepth + vineDepthEast; i = i + 1) block(1, -i, 0, "minecraft:vine[west=true]", false);
+for (num i = leafDepth - 1; i < leafDepth - 1 + vineDepthEast; i = i + 1) block(1, -i, 0, "minecraft:vine[west=true]", false);
 num vineDepthWest = randomInt(10);
-for (num i = leafDepth; i < leafDepth + vineDepthWest; i = i + 1) block(-1, -i, 0, "minecraft:vine[east=true]", false);
+for (num i = leafDepth - 1; i < leafDepth - 1 + vineDepthWest; i = i + 1) block(-1, -i, 0, "minecraft:vine[east=true]", false);
 
 
 

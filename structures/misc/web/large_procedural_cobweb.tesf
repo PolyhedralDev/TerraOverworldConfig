@@ -64,7 +64,7 @@ for (num s = 1; s <= strings; s = s + 1) {
     bl = sqrt(pow((bx2-bx1),2)+pow((bz2-bz1),2));
     bd = atan((bx2-bx1)/(bz2-bz1));
 
-    for (num bp = 0; bp < bl; bl = bl + 1) {
+    for (num bp = 0; bp < bl; bp = bp + 1) {
 
         if (((bx2-bx1) >= 0 && (bz2-bz1) >= 0) || ((bx1-bx2) <= 0 && (bz1-bz2) <= 0)) {
             xDir = 1;
