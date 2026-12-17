@@ -6,6 +6,7 @@ material: minecraft:lapis_ore
 
 material-overrides:
   minecraft:deepslate: minecraft:deepslate_lapis_ore
+  minecraft:tuff: minecraft:deepslate_lapis_ore
 
 size: 7
 

@@ -6,5 +6,6 @@ material: minecraft:emerald_ore
 
 material-overrides:
   minecraft:deepslate: minecraft:deepslate_emerald_ore
+  minecraft:tuff: minecraft:deepslate_emerald_ore
 
 size: 3

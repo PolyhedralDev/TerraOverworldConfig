@@ -6,5 +6,6 @@ material: minecraft:redstone_ore
 
 material-overrides:
   minecraft:deepslate: minecraft:deepslate_redstone_ore
+  minecraft:tuff: minecraft:deepslate_redstone_ore
 
 size: 8

@@ -6,6 +6,7 @@ material: minecraft:diamond_ore
 
 material-overrides:
   minecraft:deepslate: minecraft:deepslate_diamond_ore
+  minecraft:tuff: minecraft:deepslate_diamond_ore
 
 size: 8
 

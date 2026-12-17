@@ -6,5 +6,6 @@ material: minecraft:coal_ore
 
 material-overrides:
   minecraft:deepslate: minecraft:deepslate_coal_ore
+  minecraft:tuff: minecraft:deepslate_coal_ore
 
 size: 17

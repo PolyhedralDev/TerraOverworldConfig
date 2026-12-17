@@ -30,77 +30,77 @@
 # This behaviour is configured within each individual ore FEATURE config.
 
 lapis:
-  averageCountPerChunk: 2
+  averageCountPerChunk: 3
   salt: 3542
   range:
     min: -32
     max: 32
 
 lapis-uniform:
-  averageCountPerChunk: 4
+  averageCountPerChunk: 5
   salt: 5329
   range:
     min: -64
     max: 64
 
 diamond:
-  averageCountPerChunk: 6
+  averageCountPerChunk: 14
   salt: 1032
   range:
     min: -144
     max: 16
 
 iron:
-  averageCountPerChunk: 10
+  averageCountPerChunk: 12
   salt: 6921
   range:
     min: -24
     max: 56
 
 iron-uniform:
-  averageCountPerChunk: 10
+  averageCountPerChunk: 12
   salt: 2013
   range:
     min: -64
     max: 72
 
 iron-high:
-  averageCountPerChunk: 90
+  averageCountPerChunk: 108
   salt: 2031
   range:
     min: 80
     max: 384
 
 copper:
-  averageCountPerChunk: 16
+  averageCountPerChunk: 20
   salt: 2932
   range:
     min: -16
     max: 112
 
 redstone:
-  averageCountPerChunk: 8
+  averageCountPerChunk: 10
   salt: 7019
   range:
     min: -96
     max: -32
 
 redstone-uniform:
-  averageCountPerChunk: 4
+  averageCountPerChunk: 5
   salt: 1923
   range:
     min: -64
     max: 16
 
 coal:
-  averageCountPerChunk: 10
+  averageCountPerChunk: 24
   salt: 1068
   range:
     min: 0
     max: 192
 
 coal-uniform:
-  averageCountPerChunk: 15
+  averageCountPerChunk: 36
   salt: 7012
   range:
     min: 136
@@ -114,25 +114,25 @@ coal-high:
     max: 7
 
 gold:
-  averageCountPerChunk: 4
+  averageCountPerChunk: 5
   salt: 5912
   range:
     min: -64
     max: 32
 
 gold-uniform:
-  averageCountPerChunk: 1/2
+  averageCountPerChunk: 1
   salt: 3313
   range:
     min: -64
     max: -48
 
 gold-high:
-  averageCountPerChunk: 4
+  averageCountPerChunk: 50
   salt: 7462
   range:
-    min: -64
-    max: 32
+    min: 32
+    max: 256
 
 emerald:
   averageCountPerChunk: 100

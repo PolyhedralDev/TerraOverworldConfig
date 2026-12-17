@@ -6,5 +6,6 @@ material: minecraft:copper_ore
 
 material-overrides:
   minecraft:deepslate: minecraft:deepslate_copper_ore
+  minecraft:tuff: minecraft:deepslate_copper_ore
 
 size: 10
