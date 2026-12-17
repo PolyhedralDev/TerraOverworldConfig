@@ -215,7 +215,7 @@ if (sporeBlossomRoll == 0) {
 
 num beeNestRoll = randomInt(30); // 1 in 30 chance
 if (beeNestRoll == 0) {
-    structure(0, sideBranchMinHeight - 1, 0, "bee_nest", "NONE");
+    structure(0, sideBranchMinHeight - 1 + trunkBase, 0, "bee_nest", "NONE");
 }
 
 for (num v = 25; v > trunkBase + trunkHeight; v = v - 1) {

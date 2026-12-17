@@ -40,16 +40,31 @@ for (num r = 0; r < roots; r = r + 1) {
     for (num l = 0; l <= rootLength; l = l + 1) {
         num height = rootHeight * (1 - (l / rootLength));
         bool bottomedOut = false;
+        num rootBottom = -rootMaxDepth;
         for (num h = height; h >= -rootMaxDepth; h = h - 1) {
             if (check(round(l * rdx), round(h), round(l * rdz)) != "AIR") {
                 bottomedOut = true;
+                rootBottom = h + 1;
                 break;
             }
-            block(l * rdx, h, l * rdz, rootBlock);
         }
+        // Skip columns that never reach the ground (cliff edges) instead of leaving them hanging
         if (!bottomedOut) break;
+        for (num h = height; h >= rootBottom; h = h - 1) block(l * rdx, h, l * rdz, rootBlock);
     }
     rootAngle = rootAngle + goldenAngle;
+}
+
+// Anchor the stump: fill air below the footprint (never overwrites solid ground)
+for (num h = -3; h < 0; h = h + 1) {
+    num r = trunkRadius;
+    for (num x = -r; x < r; x = x + 1) {
+        for (num z = -r; z < r; z = z + 1) {
+            if (pow(x + trunkOffset, 2) + pow(z + trunkOffset, 2) < pow(r + trunkOffset, 2)) {
+                block(x, h, z, woodBlockY, false);
+            }
+        }
+    }
 }
 
 for (num h = 0; h < trunkHeight; h = h + 1) {
@@ -72,6 +87,26 @@ for (num l = buffer; l <= length; l = l + 1) {
     else if (abs(dz) > abs(dx)) setBlock = woodBlockZ;
 
     num yTranslate = scanOffset;
+    // Climb out of terrain first so the log is not buried when the ground is above the scan start
+    num scanUp = 0;
+    while (scanUp < 12 && (check(l * dx, yTranslate - 1, l * dz) == "LAND" ||
+        check(l * dx + 1, yTranslate - 1, l * dz) == "LAND" ||
+        check(l * dx + 1, yTranslate - 1, l * dz + 1) == "LAND" ||
+        check(l * dx, yTranslate - 1, l * dz + 1) == "LAND")) {
+        yTranslate = yTranslate + 1;
+        scanUp = scanUp + 1;
+    }
+    if (scanUp >= 12) continue;
+    // Climb out of terrain first so the log is not buried when the ground is above the scan start
+    num scanUp = 0;
+    while (scanUp < 12 && (check(l * dx, yTranslate - 1, l * dz) == "LAND" ||
+        check(l * dx + 1, yTranslate - 1, l * dz) == "LAND" ||
+        check(l * dx + 1, yTranslate - 1, l * dz + 1) == "LAND" ||
+        check(l * dx, yTranslate - 1, l * dz + 1) == "LAND")) {
+        yTranslate = yTranslate + 1;
+        scanUp = scanUp + 1;
+    }
+    if (scanUp >= 12) continue;
     while (check(l * dx, yTranslate - 1, l * dz) != "LAND" &&
         check(l * dx + 1, yTranslate - 1, l * dz) != "LAND" &&
         check(l * dx + 1, yTranslate - 1, l * dz + 1) != "LAND" &&

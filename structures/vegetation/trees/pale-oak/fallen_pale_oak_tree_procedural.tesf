@@ -59,8 +59,8 @@ for (num h = 0; h < 3; h = h + 1) {
     block(0, h, 1, woodBlockY, true);
 }
 
-if (check((length / 2) * dx, scanOffset, (length / 2) * dz) == "LAND") fail;
-if (getBlock((length / 2) * dx, scanOffset, (length / 2) * dz) != "minecraft:air") fail;
+if (check((buffer + length / 2) * dx, scanOffset, (buffer + length / 2) * dz) == "LAND") fail;
+if (getBlock((buffer + length / 2) * dx, scanOffset, (buffer + length / 2) * dz) != "minecraft:air") fail;
 
 for (num l = buffer; l <= buffer + length; l = l + 1) {
 
@@ -69,6 +69,16 @@ for (num l = buffer; l <= buffer + length; l = l + 1) {
     else if (abs(dz) > abs(dx)) setBlock = woodBlockZ;
 
     num yTranslate = scanOffset;
+    // Climb out of terrain first so the log is not buried when the ground is above the scan start
+    num scanUp = 0;
+    while (scanUp < 12 && (check(l * dx, yTranslate - 1, l * dz) == "LAND" ||
+        check(l * dx + 1, yTranslate - 1, l * dz) == "LAND" ||
+        check(l * dx + 1, yTranslate - 1, l * dz + 1) == "LAND" ||
+        check(l * dx, yTranslate - 1, l * dz + 1) == "LAND")) {
+        yTranslate = yTranslate + 1;
+        scanUp = scanUp + 1;
+    }
+    if (scanUp >= 12) continue;
     while (check(l * dx, yTranslate - 1, l * dz) != "LAND" &&
         check(l * dx + 1, yTranslate - 1, l * dz) != "LAND" &&
         check(l * dx + 1, yTranslate - 1, l * dz + 1) != "LAND" &&

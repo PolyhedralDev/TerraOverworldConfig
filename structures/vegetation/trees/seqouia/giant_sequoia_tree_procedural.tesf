@@ -36,14 +36,17 @@ for (num r = 0; r < roots; r = r + 1) {
     for (num l = 0; l <= (rootLength + randomInt(3)); l = l + 1) {
         num height = (rootHeight) * (1 - (l / rootLength));
         bool bottomedOut = false;
+        num rootBottom = -rootMaxDepth;
         for (num h = height; h >= -rootMaxDepth; h = h - 1) {
             if (check(round(l * dx), round(h), round(l * dz)) != "AIR") {
                 bottomedOut = true;
+                rootBottom = h + 1;
                 break;
             }
-            block(l * dx, h, l * dz, trunkBlock);
         }
+        // Skip columns that never reach the ground (cliff edges) instead of leaving them hanging
         if (!bottomedOut) break;
+        for (num h = height; h >= rootBottom; h = h - 1) block(l * dx, h, l * dz, trunkBlock);
     }
     rootAngle = rootAngle + goldenAngle;
 }
@@ -53,7 +56,12 @@ num currentRadius = trunkStartRadius;
 num currentRadiusSquared = pow2(currentRadius);
 num distanceSquared = 0;
 num branchAngle = randomInt(randPrecision) / randPrecision * 2 * pi;
-for (num i = -2; i < trunkHeight; i = i + 1) {
+// Reject cliff edges: the trunk base is only extended 5 blocks below the origin
+if (getBlock(4, -5, 0) == "minecraft:air" ||
+    getBlock(-4, -5, 0) == "minecraft:air" ||
+    getBlock(0, -5, 4) == "minecraft:air" ||
+    getBlock(0, -5, -4) == "minecraft:air") fail;
+for (num i = -5; i < trunkHeight; i = i + 1) {
     if (i > sideBranchMinHeight) {
         if (i % sideBranchInterval == 0) {
             // Branch direction vector

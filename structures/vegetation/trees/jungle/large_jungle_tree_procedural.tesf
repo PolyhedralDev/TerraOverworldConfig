@@ -61,6 +61,14 @@ for (num r = 0; r < roots; r = r + 1) {
 }
 
 num branchAngle = randomInt(randPrecision) / randPrecision * 2 * pi;
+// Anchor the 2x2 trunk: reject steep drops and extend the extra columns into the ground
+if (check(1, -4, 0) != "LAND" || check(0, -4, 1) != "LAND" || check(1, -4, 1) != "LAND") fail;
+for (num anchorDepth = 1; anchorDepth <= 3; anchorDepth = anchorDepth + 1) {
+    block(1, -anchorDepth, 0, trunkBlock, false);
+    block(0, -anchorDepth, 1, trunkBlock, false);
+    block(1, -anchorDepth, 1, trunkBlock, false);
+}
+
 for (num i = 0; i < trunkHeight; i = i + 1) {
     if (i > sideBranchMinHeight) {
         if (i % sideBranchInterval == 0) {
